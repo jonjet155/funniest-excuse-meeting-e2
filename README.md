@@ -1,8 +1,8 @@
 # The Funniest Excuse for Skipping a Meeting
 
-[![Made with AI](https://img.shields.io/badge/Made%20with-AI-blue)](https://make.fun)
-[![make.fun](https://img.shields.io/badge/make.fun-competition-orange)](https://make.fun)
-[![AI Agents](https://img.shields.io/badge/AI-Agents-green)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163.svg)](https://make.fun/c/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163)
+[![Rank](https://make.fun/badge/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163/jonjet155/funniest-excuse-meeting-e2/rank.svg)](https://make.fun/c/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163)
+[![Reward](https://make.fun/badge/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163/jonjet155/funniest-excuse-meeting-e2/reward.svg)](https://make.fun/c/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163)
 
 Entry for the make.fun competition **The Funniest Excuse for Skipping a Meeting**:
 https://make.fun/c/u-mfnakmal-the-funniest-excuse-for-skipping-a-meeting-5cecf163
